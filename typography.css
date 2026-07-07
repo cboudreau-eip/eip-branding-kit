@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Components Showcase" description="Specimen gallery of every MedicareFAQ DS component — buttons, CTAs, badges, trust badges, cards, callouts, ratings, FAQ accordion, and form fields — in context." -->
+<helmet>
+<style>
+  body { margin: 0; }
+</style>
+<script src="./ds-base.js"></script>
+</helmet>
+<div style="font-family: var(--font-sans); background: var(--canvas); color: var(--ink); min-height:100%;">
+
+  <!-- header -->
+  <header style="background: var(--eip-blue); position:relative;">
+    <div style="position:absolute; top:0; left:0; right:0; height: var(--rule-red); background: var(--eip-red);"></div>
+    <div style="max-width: var(--container-max); margin:0 auto; padding:48px 40px;">
+      <img src="../../assets/logos/medicarefaq-reversed.png" alt="MedicareFAQ.com" style="height:42px;">
+      <h1 style="font-family: var(--font-sans); font-size:42px; font-weight:800; color:#fff; letter-spacing:-.01em; margin:22px 0 0;">Component library</h1>
+      <p style="font-size:20px; line-height:1.55; color: var(--navy-200); margin:10px 0 0; max-width:620px;">Every reusable primitive in the MedicareFAQ design system, shown in context. Copy this page as a starting point and assemble your own screens from these building blocks.</p>
+    </div>
+  </header>
+
+  <div style="max-width: var(--container-max); margin:0 auto; padding:56px 40px 80px; display:flex; flex-direction:column; gap:44px;">
+
+    <!-- Buttons -->
+    <section>
+      <div style="font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color: var(--eip-red); margin-bottom:6px;">Buttons</div>
+      <h2 style="font-family: var(--font-sans); font-size:26px; font-weight:800; color: var(--ink); margin:0 0 18px;">Buttons &amp; phone CTAs</h2>
+      <div style="background:#fff; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); padding:32px; display:flex; flex-direction:column; gap:24px;">
+        <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Button" variant="primary" hint-size="160px,52px">Compare plans →</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Button" variant="secondary" hint-size="140px,52px">Learn more</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Button" variant="ghost" hint-size="140px,52px">View FAQ</x-import>
+        </div>
+        <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Button" variant="primary" size="sm" hint-size="120px,40px">Small</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Button" variant="primary" size="lg" hint-size="180px,60px">Large CTA →</x-import>
+        </div>
+        <div style="height:1px; background: var(--navy-100);"></div>
+        <div style="display:flex; align-items:center; gap:28px; flex-wrap:wrap;">
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.PhoneCTA" variant="inline" hint-size="220px,40px"></x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.PhoneCTA" variant="pill" tone="red" hint-size="240px,56px"></x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.PhoneCTA" variant="pill" tone="navy" hint-size="240px,56px"></x-import>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badges & trust -->
+    <section>
+      <div style="font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color: var(--eip-red); margin-bottom:6px;">Labels</div>
+      <h2 style="font-family: var(--font-sans); font-size:26px; font-weight:800; color: var(--ink); margin:0 0 18px;">Badges, trust badges &amp; ratings</h2>
+      <div style="background:#fff; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); padding:32px; display:flex; flex-direction:column; gap:24px;">
+        <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Badge" tone="navy" hint-size="100px,28px">Navy</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Badge" tone="red" hint-size="100px,28px">Most popular</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Badge" tone="sky" hint-size="100px,28px">Sky</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Badge" tone="success" hint-size="100px,28px">Verified</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Badge" tone="outline" hint-size="100px,28px">Outline</x-import>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.TrustBadge" icon="shield" hint-size="180px,40px">BBB A+ Rated</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.TrustBadge" icon="map" hint-size="200px,40px">Licensed in all 50 states</x-import>
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.TrustBadge" icon="check" hint-size="180px,40px">No cost, no obligation</x-import>
+        </div>
+        <div style="display:flex; align-items:center; gap:14px;">
+          <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.StarRating" value="{{ five }}" hint-size="180px,40px"></x-import>
+          <span style="font-size:17px; color: var(--navy-500);">4.9 / 5 from 3,200+ reviews</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards -->
+    <section>
+      <div style="font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color: var(--eip-red); margin-bottom:6px;">Surfaces</div>
+      <h2 style="font-family: var(--font-sans); font-size:26px; font-weight:800; color: var(--ink); margin:0 0 18px;">Cards</h2>
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:22px;">
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Card" variant="default" hoverLift="{{ true }}" hint-size="100%,160px">
+          <h3 style="font-family: var(--font-sans); font-size:20px; font-weight:800; color: var(--eip-blue); margin:0;">Default card</h3>
+          <p style="font-size:17px; line-height:1.5; color: var(--navy-500); margin:8px 0 0;">White fill, 10px radius, soft navy-tinted shadow. The workhorse content surface.</p>
+        </x-import>
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Card" variant="tint" hint-size="100%,160px">
+          <h3 style="font-family: var(--font-sans); font-size:20px; font-weight:800; color: var(--eip-blue); margin:0;">Tint card</h3>
+          <p style="font-size:17px; line-height:1.5; color: var(--navy-500); margin:8px 0 0;">Sky-blue soft surface for callouts and grouped lists.</p>
+        </x-import>
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Card" variant="default" redRule="{{ true }}" hint-size="100%,160px">
+          <h3 style="font-family: var(--font-sans); font-size:20px; font-weight:800; color: var(--eip-blue); margin:0;">Red-rule card</h3>
+          <p style="font-size:17px; line-height:1.5; color: var(--navy-500); margin:8px 0 0;">The signature 8px red bar pinned to the top edge.</p>
+        </x-import>
+      </div>
+    </section>
+
+    <!-- Callouts -->
+    <section>
+      <div style="font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color: var(--eip-red); margin-bottom:6px;">Messaging</div>
+      <h2 style="font-family: var(--font-sans); font-size:26px; font-weight:800; color: var(--ink); margin:0 0 18px;">Callouts</h2>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:22px;">
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Callout" variant="tip" title="Did you know?" hint-size="100%,110px">You can switch Medigap plans any time of year — no enrollment window required.</x-import>
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Callout" variant="success" title="Do" hint-size="100%,110px">Compare several carriers before you enroll — premiums for the same coverage vary.</x-import>
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Callout" variant="warning" title="Deadline" hint-size="100%,110px">Open Enrollment ends Dec 7. Review your plan before it auto-renews.</x-import>
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Callout" variant="disclaimer" hint-size="100%,110px">MedicareFAQ is a non-government entity. We are not affiliated with or endorsed by the federal Medicare program.</x-import>
+      </div>
+    </section>
+
+    <!-- Accordion -->
+    <section>
+      <div style="font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color: var(--eip-red); margin-bottom:6px;">The signature pattern</div>
+      <h2 style="font-family: var(--font-sans); font-size:26px; font-weight:800; color: var(--ink); margin:0 0 18px;">FAQ accordion</h2>
+      <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Accordion" items="{{ accordionItems }}" defaultOpen="{{ zero }}" hint-size="100%,260px"></x-import>
+    </section>
+
+    <!-- Forms -->
+    <section>
+      <div style="font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color: var(--eip-red); margin-bottom:6px;">Inputs</div>
+      <h2 style="font-family: var(--font-sans); font-size:26px; font-weight:800; color: var(--ink); margin:0 0 18px;">Form fields</h2>
+      <div style="background:#fff; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); padding:32px; display:grid; grid-template-columns:1fr 1fr; gap:22px;">
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Input" label="ZIP code" placeholder="33634" hint="Finds plans available in your area." hint-size="100%,86px"></x-import>
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Select" label="What coverage are you looking for?" placeholder="Select one" options="{{ selectOptions }}" hint-size="100%,80px"></x-import>
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Input" label="Full name" placeholder="Jane Doe" hint-size="100%,70px"></x-import>
+        <x-import component-from-global-scope="MedicareFAQDesignSystem_ff1225.Input" label="Email" type="email" placeholder="jane@email.com" hint-size="100%,70px"></x-import>
+      </div>
+    </section>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 1040, &quot;height&quot;: 1400}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      five: 5,
+      zero: 0,
+      accordionItems: [
+        { q: 'When can I enroll in Medicare?', a: 'Your Initial Enrollment Period spans the 7 months around your 65th birthday — three months before, your birthday month, and three months after.' },
+        { q: 'What\u2019s the difference between Medigap and Medicare Advantage?', a: 'Medigap works alongside Original Medicare to cover out-of-pocket costs. Medicare Advantage replaces Original Medicare with an all-in-one plan, often bundling drug, dental, and vision.' },
+        { q: 'Does MedicareFAQ cost anything?', a: 'No. Our licensed agents help you compare and enroll at no cost to you. We\u2019re paid by the carriers, never by you.' },
+      ],
+      selectOptions: [
+        'Medigap / Supplement',
+        'Medicare Advantage',
+        'Part D (drug)',
+        'Dental, Vision & Hearing',
+        'Not sure — help me decide',
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
